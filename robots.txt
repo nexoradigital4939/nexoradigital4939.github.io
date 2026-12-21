@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nexoradigital4939.github.io/sitemap.xml
