@@ -2,7 +2,7 @@
 <html lang="fr" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-gRdA8fIK8CWi982X/03BlPOPjdY3/5+tIHoOiacKG1A='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-WmhEjMPFaah+H2Pn+5nqd2FR4wXt6kqpkemYXggqbkA='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nexora Digital</title>
@@ -19,7 +19,7 @@
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:locale" content="fr_FR"><meta property="og:locale:alternate" content="ar_AR"><meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Nexora Digital","slogan":"Turning Ideas Into Digital Solutions","description":"Conception de réseaux, développement d'applications mobiles, création de sites web et solutions d'intelligence artificielle.","url":"https://nexoradigital4939.github.io/","logo":"https://nexoradigital4939.github.io/assets/icon-512.png","image":"https://nexoradigital4939.github.io/assets/og-image.jpg","telephone":"+22238399323","areaServed":"MR","availableLanguage":["fr","ar","en"],"sameAs":["https://www.instagram.com/nexora_4939/","https://www.facebook.com/profile.php?id=61596631259562"],"makesOffer":[{"@type":"Offer","name":"Network Infrastructure Design","price":"400","priceCurrency":"MRU"},{"@type":"Offer","name":"Mobile App Development","price":"650","priceCurrency":"MRU"},{"@type":"Offer","name":"Website Development","price":"600","priceCurrency":"MRU"},{"@type":"Offer","name":"AI Solutions & Automation","price":"500","priceCurrency":"MRU"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Nexora Digital","slogan":"Turning Ideas Into Digital Solutions","description":"Conception de réseaux, développement d'applications mobiles, création de sites web et solutions d'intelligence artificielle.","url":"https://nexoradigital4939.github.io/","logo":"https://nexoradigital4939.github.io/assets/icon-512.png","image":"https://nexoradigital4939.github.io/assets/og-image.jpg","telephone":"+22238399323","areaServed":"MR","availableLanguage":["fr","ar","en"],"sameAs":["https://www.instagram.com/nexora_4939/","https://www.facebook.com/profile.php?id=61596631259562"],"makesOffer":[{"@type":"Offer","name":"Network Infrastructure Design","price":"1000","priceCurrency":"MRU"},{"@type":"Offer","name":"Mobile App Development","price":"1500","priceCurrency":"MRU"},{"@type":"Offer","name":"Website Development","price":"700","priceCurrency":"MRU"},{"@type":"Offer","name":"AI Solutions & Automation","price":"600","priceCurrency":"MRU"}]}</script>
 <link rel="icon" href="assets/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="assets/icon-192.png">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
@@ -70,6 +70,7 @@ nav.links a:hover{color:var(--ink)}
   <div class="bar">
     <a class="brand" href="#top" aria-label="Nexora Digital"><img src="assets/icon-180.png" alt="" width="38" height="38"><span class="word">Nexora <b>Digital</b></span></a>
     <nav class="links">
+      <a href="#apropos" data-i="nav.about">À propos</a>
       <a href="#services" data-i="nav.services">Services</a>
       <a href="#tarifs" data-i="nav.pricing">Tarifs</a>
       <a href="#methode" data-i="nav.method">Méthode</a>
@@ -95,6 +96,8 @@ nav.links a:hover{color:var(--ink)}
 .art{position:relative;aspect-ratio:1;width:100%;max-width:560px;justify-self:center}
 .art svg{position:absolute;inset:0;width:100%;height:100%}
 .art img{position:absolute;width:46%;height:auto;aspect-ratio:1;left:27%;top:27%;filter:drop-shadow(0 24px 60px #1677ff88);border-radius:22%}
+.art canvas.gl{position:absolute;inset:-6%;width:112%;height:112%;display:block;-webkit-mask-image:radial-gradient(closest-side,#000 72%,transparent 100%);mask-image:radial-gradient(closest-side,#000 72%,transparent 100%)}
+.art.has3d img,.art.has3d svg{display:none}
 .spin{transform-origin:280px 280px;animation:spin 60s linear infinite}
 .spin2{transform-origin:280px 280px;animation:spin 90s linear infinite reverse}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -142,6 +145,25 @@ nav.links a:hover{color:var(--ink)}
         <g fill="#1677ff"><rect x="410" y="60" width="14" height="14" rx="2"/><rect x="430" y="40" width="10" height="10" rx="2" fill="#16b9e9"/><rect x="392" y="82" width="10" height="10" rx="2" opacity=".7"/></g>
       </svg>
       <img src="assets/icon-512.png" alt="" width="512" height="512">
+    </div>
+  </div>
+</section>
+
+<style>
+#apropos{background:linear-gradient(180deg,#050b1d,#081331)}
+.ab{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.ab picture{display:block;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#06102a;box-shadow:0 30px 80px -40px #1677ffaa}
+.ab img{width:100%;height:auto;display:block}
+.ab .lede{max-width:none}
+@media(max-width:860px){.ab{grid-template-columns:1fr}}
+</style>
+<section class="band" id="apropos">
+  <div class="wrap ab">
+    <picture><source srcset="assets/nexora-logo.webp" type="image/webp"><img src="assets/nexora-logo.png" alt="Nexora Digital — Turning Ideas Into Digital Solutions" width="1200" height="400" loading="lazy"></picture>
+    <div>
+      <h2 data-i="ab.h">À propos de Nexora Digital</h2>
+      <p class="lede" data-i="ab.p1">Nexora Digital est un service indépendant spécialisé dans les solutions numériques et technologiques. Nous accompagnons nos clients dans quatre domaines : la conception d’infrastructures réseau, le développement d’applications mobiles, la création de sites web professionnels, ainsi que les solutions d’intelligence artificielle et l’automatisation.</p>
+      <p class="lede" data-i="ab.p2">Notre mission est de transformer vos idées en solutions numériques pratiques, fiables et adaptées à vos besoins.</p>
     </div>
   </div>
 </section>
@@ -210,6 +232,10 @@ nav.links a:hover{color:var(--ink)}
 .amt span{font:700 16px 'Montserrat',sans-serif;color:var(--cyan)}
 .pc a{margin-top:18px;justify-content:center}
 .note{color:var(--mute);font-size:14px;margin-top:22px}
+.pay{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:26px;padding:16px 18px;border:1px solid var(--line);border-radius:16px;background:#050b1d}
+.pl{font:600 14px var(--h);color:var(--mute)}
+.pm{display:flex;flex-wrap:wrap;gap:8px}.pm[hidden]{display:none}
+.pm span{font:600 14.5px var(--h);color:#fff;background:#0f1f42;border:1px solid #2b4a86;border-radius:10px;padding:8px 14px}
 @media(max-width:1020px){.prices{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.prices{grid-template-columns:1fr}}
 </style>
@@ -226,10 +252,15 @@ nav.links a:hover{color:var(--ink)}
     </div>
     <!-- PRIX : modifier uniquement les valeurs data-mru / data-usd / data-eur ci-dessous -->
     <div class="prices">
-      <article class="pc" data-mru="400" data-usd="35" data-eur="30"><h3 data-i="s1.h">Conception d’infrastructures réseau</h3><div class="amt"><strong>400</strong><span>MRU</span></div><a class="btn sec" href="https://ig.me/m/nexora_4939" target="_blank" rel="noopener" data-i="pr.cta">Demander ce service</a></article>
-      <article class="pc" data-mru="650" data-usd="40" data-eur="40"><h3 data-i="s2.h">Développement d’applications mobiles</h3><div class="amt"><strong>650</strong><span>MRU</span></div><a class="btn sec" href="https://ig.me/m/nexora_4939" target="_blank" rel="noopener" data-i="pr.cta">Demander ce service</a></article>
-      <article class="pc" data-mru="600" data-usd="35" data-eur="35"><h3 data-i="s3.h">Création de sites web</h3><div class="amt"><strong>600</strong><span>MRU</span></div><a class="btn sec" href="https://ig.me/m/nexora_4939" target="_blank" rel="noopener" data-i="pr.cta">Demander ce service</a></article>
-      <article class="pc" data-mru="500" data-usd="25" data-eur="20"><h3 data-i="s4.h">IA &amp; automatisation</h3><div class="amt"><strong>500</strong><span>MRU</span></div><a class="btn sec" href="https://ig.me/m/nexora_4939" target="_blank" rel="noopener" data-i="pr.cta">Demander ce service</a></article>
+      <article class="pc" data-mru="1000" data-usd="35" data-eur="30"><h3 data-i="s1.h">Conception d’infrastructures réseau</h3><div class="amt"><strong>1000</strong><span>MRU</span></div><a class="btn sec" href="https://ig.me/m/nexora_4939" target="_blank" rel="noopener" data-i="pr.cta">Demander ce service</a></article>
+      <article class="pc" data-mru="1500" data-usd="40" data-eur="40"><h3 data-i="s2.h">Développement d’applications mobiles</h3><div class="amt"><strong>1500</strong><span>MRU</span></div><a class="btn sec" href="https://ig.me/m/nexora_4939" target="_blank" rel="noopener" data-i="pr.cta">Demander ce service</a></article>
+      <article class="pc" data-mru="700" data-usd="35" data-eur="35"><h3 data-i="s3.h">Création de sites web</h3><div class="amt"><strong>700</strong><span>MRU</span></div><a class="btn sec" href="https://ig.me/m/nexora_4939" target="_blank" rel="noopener" data-i="pr.cta">Demander ce service</a></article>
+      <article class="pc" data-mru="600" data-usd="25" data-eur="20"><h3 data-i="s4.h">IA &amp; automatisation</h3><div class="amt"><strong>600</strong><span>MRU</span></div><a class="btn sec" href="https://ig.me/m/nexora_4939" target="_blank" rel="noopener" data-i="pr.cta">Demander ce service</a></article>
+    </div>
+    <div class="pay" id="pay">
+      <span class="pl" data-i="pay.h">Moyens de paiement</span>
+      <div class="pm" data-cur="mru"><span>Bankily</span><span>Masrvi</span><span>Sedad</span></div>
+      <div class="pm" data-cur="fx" hidden><span data-i="pay.wire">Virement bancaire international</span></div>
     </div>
     <p class="note" data-i="pr.note">Envoyez-nous les détails de votre projet : nous confirmons ensemble le besoin avant de commencer.</p>
   </div>
@@ -323,7 +354,7 @@ ar:{"nav.services":"الخدمات","nav.pricing":"الأسعار","nav.method":
 "s4.h":"الذكاء الاصطناعي والأتمتة","s4.p":"حلول ذكاء اصطناعي وأنظمة أتمتة تبسّط المهام وترفع الكفاءة وتدعم اتخاذ قرارات أذكى.","s4.a":"روبوتات محادثة","s4.b":"أتمتة","s4.c":"توفير الوقت",
 "pr.h":"أسعار واضحة وثابتة","pr.lede":"سعر ثابت لكل خدمة. اختر الخدمة والعملة المناسبة لك.","pr.cta":"اطلب هذه الخدمة","pr.note":"أرسل لنا تفاصيل مشروعك، ونتأكد معًا من احتياجك قبل البدء.",
 "m.h":"كيف نعمل","m1.h":"تراسلنا","m1.p":"رسالة على واتساب أو Instagram أو Messenger تكفي: اختر الخدمة التي تهمك.","m2.h":"ندرس احتياجك","m2.p":"تصف لنا مشروعك، ونطرح الأسئلة المناسبة.","m3.h":"ننفّذ","m3.p":"نصمّم الحل ونطلعك على كل مرحلة.","m4.h":"نسلّم","m4.p":"تستلم حلًا جاهزًا للاستخدام ومناسبًا لاحتياجاتك.",
-"c.h":"لنتحدث عن مشروعك","c.lede":"راسلنا على واتساب أو Instagram أو Messenger، واذكر الخدمة المطلوبة وبعض التفاصيل، وسنرد عليك في أقرب وقت ممكن.","f.priv":"الخصوصية"},
+"c.h":"لنتحدث عن مشروعك","c.lede":"راسلنا على واتساب أو Instagram أو Messenger، واذكر الخدمة المطلوبة وبعض التفاصيل، وسنرد عليك في أقرب وقت ممكن.","f.priv":"الخصوصية","pay.h":"طرق الدفع","pay.wire":"تحويل بنكي دولي","nav.about":"من نحن","ab.h":"من نحن","ab.p1":"Nexora Digital خدمة مستقلة متخصصة في الحلول الرقمية والتقنية. نرافق عملاءنا في أربعة مجالات: تصميم البنية التحتية للشبكات، وتطوير تطبيقات الهاتف، وإنشاء المواقع الإلكترونية الاحترافية، وحلول الذكاء الاصطناعي والأتمتة.","ab.p2":"مهمتنا أن نحوّل أفكارك إلى حلول رقمية عملية وموثوقة ومناسبة لاحتياجاتك."},
 en:{"nav.services":"Services","nav.pricing":"Pricing","nav.method":"How we work","nav.contact":"Contact",
 "hero.title":"Your ideas, turned into reliable digital solutions.","hero.lede":"Nexora Digital is an independent service that designs your networks, builds your mobile apps and websites, and automates your work with artificial intelligence.","hero.cta":"Discuss my project","hero.cta2":"See pricing",
 "s1.t":"Networks","s2.t":"Mobile apps","s3.t":"Websites","s4.t":"AI & automation",
@@ -334,7 +365,7 @@ en:{"nav.services":"Services","nav.pricing":"Pricing","nav.method":"How we work"
 "s4.h":"AI Solutions & Automation","s4.p":"AI-powered solutions and automation systems that simplify tasks, improve efficiency and support smarter decisions.","s4.a":"Chatbots","s4.b":"Automation","s4.c":"Time saving",
 "pr.h":"Clear, fixed prices","pr.lede":"Clear, fixed prices for every service. Choose your service and preferred currency.","pr.cta":"Request this service","pr.note":"Send us your project details: we confirm your needs together before we start.",
 "m.h":"How we work","m1.h":"You message us","m1.p":"A message on WhatsApp, Instagram or Messenger is enough: pick the service you need.","m2.h":"We study your needs","m2.p":"You describe your project, we ask the right questions.","m3.h":"We build","m3.p":"We design the solution and keep you informed at every step.","m4.h":"We deliver","m4.p":"You receive a ready-to-use solution that fits your needs.",
-"c.h":"Let’s talk about your project","c.lede":"Message us on WhatsApp, Instagram or Messenger with the service you need and a few details — we’ll reply as soon as possible.","f.priv":"Privacy"}
+"c.h":"Let’s talk about your project","c.lede":"Message us on WhatsApp, Instagram or Messenger with the service you need and a few details — we’ll reply as soon as possible.","f.priv":"Privacy","pay.h":"Payment methods","pay.wire":"International bank transfer","nav.about":"About","ab.h":"About Nexora Digital","ab.p1":"Nexora Digital is an independent service specialised in digital and technology solutions. We support our clients in four areas: network infrastructure design, mobile app development, professional website creation, and artificial intelligence and automation solutions.","ab.p2":"Our mission is to turn your ideas into practical, reliable digital solutions tailored to your needs."}
 };
 const els=[...document.querySelectorAll('[data-i]')];
 const fr={};els.forEach(e=>{fr[e.dataset.i]=e.textContent});T.fr=fr;
@@ -353,6 +384,7 @@ function setLang(l){
 function setCur(c){
   document.querySelectorAll('.pc').forEach(p=>{p.querySelector('strong').textContent=p.dataset[c];p.querySelector('.amt span').textContent=c.toUpperCase()});
   document.querySelectorAll('.cur button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===c));
+  document.querySelectorAll('.pm').forEach(m=>m.hidden=(m.dataset.cur==='mru')!==(c==='mru'));
 }
 document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
 document.querySelectorAll('.cur button').forEach(b=>b.addEventListener('click',()=>setCur(b.dataset.c)));
@@ -363,5 +395,7 @@ setLang(start);
 document.getElementById('yr').textContent=new Date().getFullYear();
 }
 </script>
+<script src="assets/three.min.js" defer></script>
+<script src="assets/logo3d.js" defer></script>
 </body>
 </html>
