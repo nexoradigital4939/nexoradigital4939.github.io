@@ -2,7 +2,7 @@
 <html lang="fr" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-WmhEjMPFaah+H2Pn+5nqd2FR4wXt6kqpkemYXggqbkA='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-7MmD+Wg5vBeQW8C0PnNmZknSYlNuHFAuFMIB8uL86OI='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://nexora-agent.nexoradigital4939.workers.dev; base-uri 'self'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nexora Digital</title>
@@ -318,6 +318,44 @@ nav.links a:hover{color:var(--ink)}
       <a class="chn ig" href="https://ig.me/m/nexora_4939" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg><span class="cn">Instagram</span><span class="cv">@nexora_4939</span></a>
       <a class="chn ms" href="https://m.me/61596631259562" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.4 2 2 6.1 2 11.7c0 2.9 1.2 5.5 3.2 7.2V22l3-1.6c1.2.3 2.5.5 3.8.5 5.6 0 10-4.1 10-9.7S17.6 2 12 2zm1 13-2.5-2.7L5.6 15l5.4-5.7 2.6 2.7 4.8-2.7L13 15z"/></svg><span class="cn">Messenger</span><span class="cv">Nexora Digital</span></a>
     </div>
+    <style>
+    .of{margin:34px auto 0;text-align:start;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;max-width:720px}
+    .of h3{font:700 20px var(--h);margin:0 0 6px}
+    .of p.n{color:var(--mute);font-size:14.5px;margin:0 0 16px}
+    .of .g{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+    .of label{display:block;font-size:14px;color:var(--mist);margin-bottom:5px}
+    .of input,.of select,.of textarea{width:100%;box-sizing:border-box;background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:12px;font:15px var(--b)}
+    .of textarea{min-height:130px;resize:vertical}
+    .of input:focus,.of select:focus,.of textarea:focus{outline:2px solid var(--blue);outline-offset:1px}
+    .of .full{grid-column:1/-1}
+    .of{position:relative}.of .hp{position:absolute;inset-inline-start:0;top:0;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);opacity:0;pointer-events:none}
+    .of button{margin-top:14px}
+    .of .st{margin-top:12px;font-size:15px;min-height:1.4em}
+    .of .st.ok{color:#3ddc97}.of .st.er{color:#ff7a85}
+    @media(max-width:620px){.of .g{grid-template-columns:1fr}}
+    </style>
+    <form class="of" id="order" novalidate>
+      <h3 data-i="o.h">Envoyez votre demande</h3>
+      <p class="n" data-i="o.n">Décrivez votre projet : nous l’étudions et revenons vers vous avec les prochaines étapes.</p>
+      <div class="g">
+        <div><label for="o-name" data-i="o.name">Votre nom</label><input id="o-name" name="name" maxlength="100" autocomplete="name" required></div>
+        <div><label for="o-contact" data-i="o.contact">WhatsApp ou e-mail</label><input id="o-contact" name="contact" maxlength="120" autocomplete="tel" dir="ltr" required></div>
+        <div class="full"><label for="o-service" data-i="o.service">Service</label>
+          <select id="o-service" name="service" required>
+            <option value="" data-i="o.pick">Choisissez un service</option>
+            <option value="networks" data-i="s1.t">Réseaux</option>
+            <option value="apps" data-i="s2.t">Applications mobiles</option>
+            <option value="websites" data-i="s3.t">Sites web</option>
+            <option value="ai" data-i="s4.t">IA &amp; automatisation</option>
+          </select></div>
+        <div class="full"><label for="o-details" data-i="o.details">Votre projet</label>
+          <textarea id="o-details" name="details" maxlength="4000" required data-ph="o.ph" placeholder="Votre activité, ce que vous voulez obtenir, vos idées, votre délai…"></textarea></div>
+        <div class="hp" aria-hidden="true"><label for="o-website">Website</label><input id="o-website" name="website" tabindex="-1" autocomplete="off"></div>
+      </div>
+      <button class="btn pri" type="submit" data-i="o.send">Envoyer la demande</button>
+      <p class="st" id="o-status" role="status" aria-live="polite"></p>
+      <p class="n" style="margin:8px 0 0;font-size:13px"><span data-i="o.priv">En envoyant ce formulaire, vous acceptez notre</span> <a href="privacy.html" style="color:var(--mist)" data-i="f.priv">Confidentialité</a></p>
+    </form>
   </div>
 </section>
 
@@ -344,7 +382,7 @@ footer .tl{direction:ltr}
 <script>
 {
 const T={
-ar:{"nav.services":"الخدمات","nav.pricing":"الأسعار","nav.method":"طريقة العمل","nav.contact":"تواصل معنا",
+ar:{"o.h":"أرسل طلبك","o.n":"صف لنا مشروعك، وسندرسه ونعود إليك بالخطوات التالية.","o.name":"اسمك","o.contact":"واتساب أو بريد إلكتروني","o.service":"الخدمة","o.pick":"اختر خدمة","o.details":"مشروعك","o.ph":"نشاطك، وما تريد تحقيقه، وأفكارك، والمهلة المطلوبة…","o.send":"إرسال الطلب","o.priv":"بإرسال هذا النموذج، فإنك توافق على سياسة","o.ok":"تم استلام طلبك ✅ رقم الطلب: ","o.ok2":". سنتواصل معك قريبًا.","o.err":"تعذّر الإرسال. حاول مرة أخرى أو راسلنا على واتساب.","o.req":"يرجى ملء جميع الحقول ووصف مشروعك بجملة على الأقل.","o.rate":"أرسلت طلبات كثيرة، يرجى المحاولة لاحقًا أو مراسلتنا على واتساب.","o.wait":"جارٍ الإرسال…","nav.services":"الخدمات","nav.pricing":"الأسعار","nav.method":"طريقة العمل","nav.contact":"تواصل معنا",
 "hero.title":"نحوّل أفكارك إلى حلول رقمية موثوقة.","hero.lede":"Nexora Digital خدمة مستقلة تصمّم شبكاتك، وتطوّر تطبيقاتك ومواقعك الإلكترونية، وتؤتمت عملك بالذكاء الاصطناعي.","hero.cta":"ناقش مشروعك معنا","hero.cta2":"اطّلع على الأسعار",
 "s1.t":"الشبكات","s2.t":"تطبيقات الهاتف","s3.t":"المواقع الإلكترونية","s4.t":"الذكاء الاصطناعي والأتمتة",
 "svc.h":"أربع خبرات، وجهة واحدة","svc.lede":"من البنية التحتية إلى الذكاء الاصطناعي، نبني حلولًا عملية وموثوقة ومناسبة لاحتياجاتك.",
@@ -355,7 +393,7 @@ ar:{"nav.services":"الخدمات","nav.pricing":"الأسعار","nav.method":
 "pr.h":"أسعار واضحة وثابتة","pr.lede":"سعر ثابت لكل خدمة. اختر الخدمة والعملة المناسبة لك.","pr.cta":"اطلب هذه الخدمة","pr.note":"أرسل لنا تفاصيل مشروعك، ونتأكد معًا من احتياجك قبل البدء.",
 "m.h":"كيف نعمل","m1.h":"تراسلنا","m1.p":"رسالة على واتساب أو Instagram أو Messenger تكفي: اختر الخدمة التي تهمك.","m2.h":"ندرس احتياجك","m2.p":"تصف لنا مشروعك، ونطرح الأسئلة المناسبة.","m3.h":"ننفّذ","m3.p":"نصمّم الحل ونطلعك على كل مرحلة.","m4.h":"نسلّم","m4.p":"تستلم حلًا جاهزًا للاستخدام ومناسبًا لاحتياجاتك.",
 "c.h":"لنتحدث عن مشروعك","c.lede":"راسلنا على واتساب أو Instagram أو Messenger، واذكر الخدمة المطلوبة وبعض التفاصيل، وسنرد عليك في أقرب وقت ممكن.","f.priv":"الخصوصية","pay.h":"طرق الدفع","pay.wire":"تحويل بنكي دولي","nav.about":"من نحن","ab.h":"من نحن","ab.p1":"Nexora Digital خدمة مستقلة متخصصة في الحلول الرقمية والتقنية. نرافق عملاءنا في أربعة مجالات: تصميم البنية التحتية للشبكات، وتطوير تطبيقات الهاتف، وإنشاء المواقع الإلكترونية الاحترافية، وحلول الذكاء الاصطناعي والأتمتة.","ab.p2":"مهمتنا أن نحوّل أفكارك إلى حلول رقمية عملية وموثوقة ومناسبة لاحتياجاتك."},
-en:{"nav.services":"Services","nav.pricing":"Pricing","nav.method":"How we work","nav.contact":"Contact",
+en:{"o.h":"Send your request","o.n":"Describe your project: we study it and get back to you with the next steps.","o.name":"Your name","o.contact":"WhatsApp or email","o.service":"Service","o.pick":"Choose a service","o.details":"Your project","o.ph":"Your business, what you want to achieve, your ideas, your deadline…","o.send":"Send request","o.priv":"By sending this form, you accept our","o.ok":"Request received ✅ Reference: ","o.ok2":". We will contact you soon.","o.err":"Sending failed. Please try again or message us on WhatsApp.","o.req":"Please fill in all fields and describe your project in at least one sentence.","o.rate":"Too many requests, please try later or message us on WhatsApp.","o.wait":"Sending…","nav.services":"Services","nav.pricing":"Pricing","nav.method":"How we work","nav.contact":"Contact",
 "hero.title":"Your ideas, turned into reliable digital solutions.","hero.lede":"Nexora Digital is an independent service that designs your networks, builds your mobile apps and websites, and automates your work with artificial intelligence.","hero.cta":"Discuss my project","hero.cta2":"See pricing",
 "s1.t":"Networks","s2.t":"Mobile apps","s3.t":"Websites","s4.t":"AI & automation",
 "svc.h":"Four areas of expertise, one partner","svc.lede":"From infrastructure to artificial intelligence, we build practical, reliable solutions tailored to your needs.",
@@ -391,10 +429,11 @@ document.querySelectorAll('.cur button').forEach(b=>b.addEventListener('click',(
 let saved=null;try{saved=localStorage.getItem('nx-lang')}catch(e){}
 const nav=(navigator.language||'').slice(0,2);
 const start=saved||(nav==='ar'?'ar':nav==='en'?'en':'fr');
-setLang(start);
+window.NX_T=T;setLang(start);
 document.getElementById('yr').textContent=new Date().getFullYear();
 }
 </script>
+<script src="assets/order.js" defer></script>
 <script src="assets/three.min.js" defer></script>
 <script src="assets/logo3d.js" defer></script>
 </body>
